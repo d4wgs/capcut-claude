@@ -434,9 +434,15 @@ def near(a, b):
 def compare(old, new, fps):
     where = lambda x: f"{x['track']} '{x['what']}' at {x['start'] / fps:.2f}s"
     ch = [f"removed: {where(old[k])}" for k in old if k not in new] + [f"added: {where(new[k])}" for k in new if k not in old]
+    def show(f, a, b):
+        if f in ("start", "dur", "src"): return f"{ {'dur': 'length'}.get(f, f)} {a / fps:.2f}s -> {b / fps:.2f}s"
+        if f == "volume": return f"volume {db(a):+.1f} dB -> {db(b):+.1f} dB"
+        if f == "speed": return f"speed {a:g} -> {b:g}"
+        if f == "what": return f"text '{a}' -> '{b}'"
+        return f
     for k in old:
         if k in new:
-            diff = [f for f in old[k] if f != "track" and not near(old[k][f], new[k].get(f))]
+            diff = [show(f, old[k][f], new[k].get(f)) for f in old[k] if f != "track" and not near(old[k][f], new[k].get(f))]
             if diff: ch.append(f"changed {where(old[k])}: {', '.join(diff)}")
     return ch
 

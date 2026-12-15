@@ -50,6 +50,8 @@ Tools folder: `${CLAUDE_SKILL_DIR}/scripts` (call it TOOLS). Run Python as `pyth
      `powershell -NoProfile -ExecutionPolicy Bypass -File "TOOLS/copy_draft.ps1" -Source "<base_project>" -Dest "<project>"`
    - Existing project: run `capcut_build.py diff "<plan>"` first. If it says EDITED, show the user the listed changes and ask
      whether to copy their edits into the plan. If yes: update the plan, rebuild, show the preview, get a quick yes.
+     Times map straight to plan times; a slider change of N dB becomes the matching `audio_gain_db` / `gain_db` change of
+     N dB (the loudness step may shift the result slightly: say so).
      Either way, only after their answer, install with `--force` (a backup is made first).
    - Install: `python -I "TOOLS/capcut_build.py" install "<plan>"` (in the real terminal).
 7. **Double-check.** Run the `VERIFY:` line that install printed, in the real terminal. It must end `VERIFY OK`.
