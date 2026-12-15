@@ -1,0 +1,12 @@
+{
+  "name": "capcut-claude",
+  "description": "Private CapCut editing skill for the Claude desktop app on Windows.",
+  "owner": {"name": "d4wgs"},
+  "plugins": [
+    {
+      "name": "capcut-editor",
+      "source": "./plugins/capcut-editor",
+      "description": "Edit short vertical gaming videos in CapCut by writing its project files. Run with /capcut-edit."
+    }
+  ]
+}

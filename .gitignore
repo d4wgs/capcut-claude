@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Personal settings and video work (never commit clips, music, fonts, projects or paths)
+settings.json
+_capcut_work/
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.ttf
+*.otf
+NOTES.md
+
+# OS / editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/

@@ -1,0 +1,7 @@
+{
+ "ffmpeg": "C:\\path\\to\\ffmpeg\\bin\\ffmpeg.exe",
+ "work_root": "C:\\Users\\YOU\\Videos\\CapCut Work",
+ "sounds_dir": "C:\\Users\\YOU\\Music\\Cleared Sounds",
+ "fonts_dir": "C:\\Users\\YOU\\AppData\\Local\\Microsoft\\Windows\\Fonts",
+ "base_project": "capcut-edit base"
+}

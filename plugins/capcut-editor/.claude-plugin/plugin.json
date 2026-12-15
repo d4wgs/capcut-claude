@@ -1,0 +1,6 @@
+{
+  "name": "capcut-editor",
+  "description": "Edit short vertical gaming videos in CapCut (Windows) by writing CapCut project files directly. Run with /capcut-edit.",
+  "author": {"name": "d4wgs"},
+  "keywords": ["capcut", "video", "shorts", "tiktok"]
+}
